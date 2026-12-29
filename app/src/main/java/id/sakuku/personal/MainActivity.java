@@ -1,6 +1,6 @@
 package id.sakuku.personal;
 
-import android.app.Activity;
+import androidx.fragment.app.FragmentActivity;
 import android.os.Bundle;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebSettings;
@@ -11,7 +11,7 @@ import androidx.biometric.BiometricPrompt;
 import androidx.core.content.ContextCompat;
 import java.util.concurrent.Executor;
 
-public class MainActivity extends Activity {
+public class MainActivity extends FragmentActivity {
     private WebView web;
     @Override public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
